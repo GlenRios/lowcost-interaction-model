@@ -1,0 +1,10 @@
+transformers
+peft
+trl
+accelerate
+datasets
+pyarrow
+pandas
+tqdm
+huggingface_hub
+sentencepiece
