@@ -1,0 +1,40 @@
+{"id":"g01","group":"general","pregunta":"¿Cuál es la capital de Francia?","clave":"París"}
+{"id":"g02","group":"general","pregunta":"¿Cuál es la capital de Italia?","clave":"Roma"}
+{"id":"g03","group":"general","pregunta":"¿Cuál es la capital de España?","clave":"Madrid"}
+{"id":"g04","group":"general","pregunta":"¿Cuál es la capital de Alemania?","clave":"Berlín"}
+{"id":"g05","group":"general","pregunta":"¿Cuál es la capital de Japón?","clave":"Tokio|Tokyo"}
+{"id":"g06","group":"general","pregunta":"¿Cuál es la capital de Argentina?","clave":"Buenos Aires"}
+{"id":"g07","group":"general","pregunta":"¿Cuál es la capital de México?","clave":"Ciudad de México|Mexico City"}
+{"id":"g08","group":"general","pregunta":"¿Cuál es la capital de Cuba?","clave":"La Habana|Habana|Havana"}
+{"id":"g09","group":"general","pregunta":"¿Cuál es la capital de Portugal?","clave":"Lisboa"}
+{"id":"g10","group":"general","pregunta":"¿Cuál es la capital de Rusia?","clave":"Moscú"}
+{"id":"g11","group":"general","pregunta":"¿Cuál es la capital de Chile?","clave":"Santiago"}
+{"id":"g12","group":"general","pregunta":"¿Cuál es la capital del Reino Unido?","clave":"Londres"}
+{"id":"g13","group":"general","pregunta":"¿Cuánto es 7 por 8?","clave":"56|cincuenta y seis"}
+{"id":"g14","group":"general","pregunta":"¿Cuánto es 12 más 15?","clave":"27|veintisiete"}
+{"id":"g15","group":"general","pregunta":"¿Cuánto es 100 menos 37?","clave":"63|sesenta y tres"}
+{"id":"g16","group":"general","pregunta":"¿Cuánto es 9 por 9?","clave":"81|ochenta y uno"}
+{"id":"g17","group":"general","pregunta":"¿Cuál es la raíz cuadrada de 144?","clave":"12|doce"}
+{"id":"g18","group":"general","pregunta":"¿Cuántos segundos tiene un minuto?","clave":"60|sesenta"}
+{"id":"g19","group":"general","pregunta":"¿Cuántos meses tiene un año?","clave":"12|doce"}
+{"id":"g20","group":"general","pregunta":"¿Cuántos lados tiene un triángulo?","clave":"3|tres"}
+{"id":"g21","group":"general","pregunta":"¿Quién escribió Don Quijote de la Mancha?","clave":"Cervantes"}
+{"id":"g22","group":"general","pregunta":"¿Quién pintó La Gioconda?","clave":"Leonardo da Vinci|Da Vinci"}
+{"id":"g23","group":"general","pregunta":"¿Quién escribió Cien años de soledad?","clave":"García Márquez"}
+{"id":"g24","group":"general","pregunta":"¿Quién fue el primer presidente de los Estados Unidos?","clave":"Washington"}
+{"id":"g25","group":"general","pregunta":"¿Quién propuso la teoría de la relatividad?","clave":"Einstein"}
+{"id":"g26","group":"general","pregunta":"¿Quién descubrió la penicilina?","clave":"Fleming"}
+{"id":"g27","group":"general","pregunta":"¿Cuál es el planeta más grande del sistema solar?","clave":"Júpiter|Jupiter"}
+{"id":"g28","group":"general","pregunta":"¿Cuál es el planeta más cercano al Sol?","clave":"Mercurio"}
+{"id":"g29","group":"general","pregunta":"¿Cuál es el símbolo químico del agua?","clave":"H2O|H₂O"}
+{"id":"g30","group":"general","pregunta":"¿Qué elemento químico tiene el símbolo Fe?","clave":"hierro"}
+{"id":"g31","group":"general","pregunta":"¿Qué elemento químico tiene el símbolo O?","clave":"oxígeno"}
+{"id":"g32","group":"general","pregunta":"¿Cuál es el océano más grande del mundo?","clave":"Pacífico|Pacific"}
+{"id":"g33","group":"general","pregunta":"¿En qué continente está Egipto?","clave":"África|africano|africana"}
+{"id":"g34","group":"general","pregunta":"¿Cuál es el idioma oficial de Brasil?","clave":"portugués"}
+{"id":"g35","group":"general","pregunta":"¿En qué año llegó Cristóbal Colón a América?","clave":"1492"}
+{"id":"g36","group":"general","pregunta":"¿En qué año cayó el Muro de Berlín?","clave":"1989"}
+{"id":"g37","group":"general","pregunta":"¿Cuál es el animal terrestre más grande?","clave":"elefante"}
+{"id":"w01","group":"ww2_general","pregunta":"¿En qué año comenzó la Segunda Guerra Mundial?","clave":"1939"}
+{"id":"w02","group":"ww2_general","pregunta":"¿En qué año terminó la Segunda Guerra Mundial?","clave":"1945"}
+{"id":"w03","group":"ww2_general","pregunta":"¿Qué país invadió Alemania en 1939 al comenzar la Segunda Guerra Mundial?","clave":"Polonia"}
