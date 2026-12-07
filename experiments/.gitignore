@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+models/
+adapters/
+data/raw/
+tools/
+data/ww2_articles/
+data/splits*/
+*.log
+*.tried
+data/eval/paraphrases_L4*.jsonl
+data/generated/audit_sample.csv
