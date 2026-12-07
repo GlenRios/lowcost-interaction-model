@@ -10,3 +10,5 @@ data/splits*/
 *.tried
 data/eval/paraphrases_L4*.jsonl
 data/generated/audit_sample.csv
+data/generated/pilot.jsonl
+data/probe_*.txt
